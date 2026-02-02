@@ -1,2 +1,2 @@
 # gsim
-gravitational sim for a level coursework
+gravitational sim for a level coursework yayyyyyyy
